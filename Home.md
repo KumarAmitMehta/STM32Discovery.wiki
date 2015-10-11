@@ -4,11 +4,11 @@
 
 
 ### Prerequisites
-**Development platform:** Windows 7 on later
+* **Development platform:** Windows 7 on later
 
-**Integrated Development Environment:** KEIL uVision5
+* **Integrated Development Environment:** KEIL uVision5
 
-**Target board:** STM32 Discovery board
+* **Target board:** STM32 Discovery board
 
 ### Setup
 Clone this repository.
