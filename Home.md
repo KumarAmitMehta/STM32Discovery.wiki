@@ -12,3 +12,7 @@
 
 ### Setup
 Clone [my STM32 Discovery examples repository](https://github.com/KumarAmitMehta/STM32Discovery.git)
+
+### Queries
+Send mail to  
+gmate.amit@gmail.com
