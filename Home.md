@@ -11,4 +11,4 @@
 * **Target board:** [STM32F0xx Discovery board](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF253215?sc=internet/evalboard/product/253215.jsp)
 
 ### Setup
-Clone this repository.
+Clone [my STM32 Discovery examples repository](https://github.com/KumarAmitMehta/STM32Discovery.git)
