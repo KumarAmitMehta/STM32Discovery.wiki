@@ -6,7 +6,7 @@
 ### Prerequisites
 * **Development platform:** Windows 7 on later
 
-* **Integrated Development Environment:** KEIL uVision5
+* **Integrated Development Environment:** [KEIL uVision 5](http://www2.keil.com/stmicroelectronics-stm32/mdk)
 
 * **Target board:** [KEIL uVison5](http://www2.keil.com/stmicroelectronics-stm32/mdk)
 
