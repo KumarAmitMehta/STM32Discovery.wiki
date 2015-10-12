@@ -8,8 +8,9 @@
 
 * **Integrated Development Environment:** KEIL uVision5
 
-* **Target board:** STM32 Discovery board
+* **Target board:** [KEIL uVison5](http://www2.keil.com/stmicroelectronics-stm32/mdk)
 
 ### Setup
 Clone this repository.
 
+[KEIL uVison5](http://www2.keil.com/stmicroelectronics-stm32/mdk)[KEIL uVison5](http://www2.keil.com/stmicroelectronics-stm32/mdk)[Keil MDK](http://www2.keil.com/stmicroelectronics-stm32/mdk)[Keil MDK](http://www2.keil.com/stmicroelectronics-stm32/mdk)[Keil MDK](http://www2.keil.com/stmicroelectronics-stm32/mdk)[Keil MDK](http://www2.keil.com/stmicroelectronics-stm32/mdk)[Keil MDK](http://www2.keil.com/stmicroelectronics-stm32/mdk)[Keil MDK](http://www2.keil.com/stmicroelectronics-stm32/mdk)
